@@ -60,6 +60,9 @@ module Data.SBV.Control (
      -- * Resetting the solver state
      , resetAssertions
 
+     -- * Managing contexts
+     , inNewContext
+
      -- * Constructing assignments
      , (|->)
 
